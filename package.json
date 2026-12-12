@@ -1,0 +1,9 @@
+{
+  "name": "nexus-scholar-demo-shell",
+  "version": "1.0.0",
+  "private": true,
+  "description": "毕业设计论文方案生成系统 · 论文查重系统 · 一键排版参考稿 · 学术支持 —— 界面演示外壳（纯前端 mock，无接口、无算法、无真实数据）",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
